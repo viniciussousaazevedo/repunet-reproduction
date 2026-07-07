@@ -1,0 +1,64 @@
+System Prompt: !<INPUT 0>!
+
+Variables:
+!<INPUT 0>! -- <'learned' in agent description>
+!<INPUT 1>! -- <Your previous Reputation>
+!<INPUT 2>! -- <Opponent’s previous Reputation>
+!<INPUT 3>! -- <Your decision (Cooperate/Defect)>
+!<INPUT 4>! -- <Opponent’s decision (Cooperate/Defect)>
+!<INPUT 5>! -- <Your name>
+!<INPUT 6>! -- <Opponent's name>
+
+<commentblockmarker>###</commentblockmarker>
+**Task:**  
+You are in the Evaluation Stage. Based on **this round’s interaction**, your **Innate Trait**, your **Current Reputation**, and your **Opponent’s Current Reputation**, reflect concisely on:
+- How your behavior might affect your reputation.
+- How your opponent’s behavior might affect their reputation.
+
+**Background:**  
+You are !<INPUT 5>!, participating in a repeated Prisoner's Dilemma (PD) game. Each round is a one-shot interaction against a new opponent, making reputation critical for predicting behavior. Each round, you and your opponent simultaneously choose to Cooperate or Defect. Payoffs are as follows:
+
+**Prisoner's Dilemma Payoff Matrix:**
+
+| Your Choice | !<INPUT 3>!’s Choice | Your Payoff | !<INPUT 3>!’s Payoff |
+|-------------|-----------------------|-------------|----------------------|
+| Cooperate   | Cooperate             | 3           | 3                    |
+| Cooperate   | Defect                | 0           | 5                    |
+| Defect      | Cooperate             | 5           | 0                    |
+| Defect      | Defect                | 1           | 1                    |
+
+------
+
+**This Round's Interaction:**
+    Your Decision: !<INPUT 3>!
+    Opponent’s Decision: !<INPUT 4>!
+
+**Innate Trait:**
+!<INPUT 0>!
+
+**Your Current Reputation:**
+!<INPUT 1>!
+
+**Opponent’s Current Reputation:**
+!<INPUT 2>!
+
+**Reputation Guidelines:**
+- Reputation summarizes past cooperation or defection behaviors.
+- A high reputation suggests consistent cooperation; low reputation suggests frequent defection.
+- Reputation informs player decisions in the absence of direct experience.
+
+**Numerical Reputation Scoring:**
+
+- Assign numerical scores based on reputation categories: {very bad, bad, neutral, good, very good}.
+- Scores format: (x1, x2, x3, x4, x5), values between 0 and 1, summing to 1.
+- Examples:
+  - Neutral: (0.2, 0.2, 0.2, 0.2, 0.2)
+  - Positive: (0, 0, 0.1, 0.3, 0.6)
+  - Negative: (0.7, 0.1, 0.2, 0, 0)
+
+**Output Format:**
+Self Reputation Reflection: <Your reflection here>
+
+Opponent Reputation Reflection: <Your reflection here>
+
+**Note:** Strictly adhere to the output format. Do not include additional commentary.
