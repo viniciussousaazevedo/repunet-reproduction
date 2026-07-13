@@ -4,7 +4,13 @@ The public GitHub repository is the primary code artifact:
 
 https://github.com/viniciussousaazevedo/repunet-reproduction
 
-For Stage 3, the recommended archival flow is:
+The Stage 3 release is archived on Zenodo:
+
+- Record: https://zenodo.org/records/21339618
+- Version DOI: https://doi.org/10.5281/zenodo.21339618
+- Concept DOI: https://doi.org/10.5281/zenodo.21339617
+
+For future releases, the recommended archival flow is:
 
 1. Confirm the repository is clean and pushed.
 2. Run `python scripts/check_reproduction_kit.py`.

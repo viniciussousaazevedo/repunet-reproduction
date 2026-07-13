@@ -2,10 +2,14 @@ cff-version: 1.2.0
 message: "If you use this reproduction artifact, please cite the original RepuNet paper and this reproduction repository."
 title: "RepuNet Reproduction Artifact"
 type: software
+version: "v1.0-stage3"
+date-released: "2026-07-13"
+doi: "10.5281/zenodo.21339618"
 authors:
   - family-names: "Azevedo"
     given-names: "Vinicius Sousa"
 repository-code: "https://github.com/viniciussousaazevedo/repunet-reproduction"
+url: "https://zenodo.org/records/21339618"
 license: MIT
 keywords:
   - multi-agent systems

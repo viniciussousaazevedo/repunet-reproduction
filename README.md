@@ -27,6 +27,12 @@
 
 This repository is the public reproduction artifact for a master's course reproduction of the RepuNet paper. It preserves the adapted execution harness, seed states, scripts, compact result summaries, and reproducibility documentation needed for Stage 3 of the project.
 
+Archived release:
+
+- Zenodo record: <https://zenodo.org/records/21339618>
+- Version DOI: <https://doi.org/10.5281/zenodo.21339618>
+- Concept DOI: <https://doi.org/10.5281/zenodo.21339617>
+
 Important reproduction files:
 
 | File | Purpose |

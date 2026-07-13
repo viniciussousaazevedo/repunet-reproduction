@@ -1,6 +1,7 @@
 {
   "title": "RepuNet Reproduction Artifact",
   "description": "Reproduction artifact for the paper 'Reputation as a Solution to Cooperation Collapse in LLM-based MASs'. The artifact contains the adapted RepuNet execution harness, seeds, scenario code, scripts, reproducibility documentation, and summary results used in a master's course reproduction study.",
+  "version": "v1.0-stage3",
   "creators": [
     {
       "name": "Azevedo, Vinicius Sousa"
