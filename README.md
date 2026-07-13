@@ -9,7 +9,7 @@
 [![LLM Backend](https://img.shields.io/badge/LLM-OpenAI--compatible-0f766e)](#configuration)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-<a href="README.md"><kbd>English</kbd></a> <a href="README_ZH.md"><kbd>简体中文</kbd></a>
+<a href="README.md"><kbd>English</kbd></a>
 
 [Paper](https://arxiv.org/abs/2505.05029) |
 [HTML](https://arxiv.org/html/2505.05029v2) |
@@ -39,8 +39,6 @@ Important reproduction files:
 | --- | --- |
 | `docs/REPRODUCIBILITY.md` | End-to-end setup, execution, analysis, and expected-result guide. |
 | `docs/ARTIFACT_MANIFEST.md` | Map of source code, seeds, scripts, environment files, and results. |
-| `docs/ETAPA3_CHECKLIST.md` | Course Stage 3 requirement checklist. |
-| `docs/OPEN_SCIENCE_ARCHIVING.md` | Instructions for publishing the artifact on Zenodo, OSF, Figshare, or equivalent platforms. |
 | `utils.example.py` | Safe local LLM configuration template without real API keys. |
 | `results/` | Compact reproduced metrics and article-facing figures. |
 

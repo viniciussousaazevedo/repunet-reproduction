@@ -19,8 +19,6 @@ REQUIRED_PATHS = [
     ".zenodo.json",
     "docs/REPRODUCIBILITY.md",
     "docs/ARTIFACT_MANIFEST.md",
-    "docs/OPEN_SCIENCE_ARCHIVING.md",
-    "docs/ETAPA3_CHECKLIST.md",
     "scripts/run_simulation.py",
     "scripts/analyze_etapa2_results.py",
     "scripts/reproduce_stage3.sh",

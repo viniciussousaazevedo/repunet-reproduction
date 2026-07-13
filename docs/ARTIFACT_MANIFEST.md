@@ -63,7 +63,6 @@ Full logs and generated analysis folders are excluded from Git. They can be rege
 | --- | --- |
 | `CITATION.cff` | Citation metadata for GitHub and archival platforms. |
 | `.zenodo.json` | Zenodo metadata template for DOI generation. |
-| `docs/OPEN_SCIENCE_ARCHIVING.md` | Publication details for GitHub and Zenodo/OSF/Figshare. |
 
 The Stage 3 release is archived on Zenodo:
 
