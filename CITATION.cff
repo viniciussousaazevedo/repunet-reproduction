@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this reproduction artifact, please cite the original RepuNet paper and this reproduction repository."
+title: "RepuNet Reproduction Artifact"
+type: software
+authors:
+  - family-names: "Azevedo"
+    given-names: "Vinicius Sousa"
+repository-code: "https://github.com/viniciussousaazevedo/repunet-reproduction"
+license: MIT
+keywords:
+  - multi-agent systems
+  - large language models
+  - reputation
+  - reproducibility
+  - cooperation collapse
+references:
+  - type: article
+    title: "Reputation as a Solution to Cooperation Collapse in LLM-based MASs"
+    authors:
+      - family-names: "Ren"
+        given-names: "Siyue"
+    year: 2026
+    doi: "10.48550/arXiv.2505.05029"
+    url: "https://arxiv.org/abs/2505.05029"

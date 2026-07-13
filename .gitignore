@@ -37,4 +37,6 @@ analysis_return/
 
 .ruff_cache/
 *.egg-info/
+dist/
 rate_trend_*.png
+!results/figures/rate_trend_*.png

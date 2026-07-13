@@ -1,0 +1,7 @@
+scenario,condition,original_rate,reproduction_rate,successes,total,ci_low,ci_high,last5_steps
+PD,with RepuNet,0.93,0.82,82,100,0.7333,0.8830,56;57;58;59;60
+PD,w/o RepuNet,0.09,0.04,4,100,0.0157,0.0984,56;57;58;59;60
+VP,with RepuNet,0.85,0.74,74,100,0.6463,0.8160,176;181;186;191;196
+VP,w/o RepuNet,0.19,0.08,8,100,0.0411,0.1500,176;181;186;191;196
+TI,with RepuNet,0.98,0.8980,44,49,0.7824,0.9556,96;97;98;99;100
+TI,w/o RepuNet,0.17,0.0417,2,48,0.0115,0.1398,96;97;98;99;100

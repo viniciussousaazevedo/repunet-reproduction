@@ -23,6 +23,23 @@
 
 **RepuNet** is a simulation framework for studying how operational reputation systems can mitigate cooperation collapse in LLM-based multi-agent systems (MASs). Agents reason with an OpenAI-compatible LLM backend, update self and peer reputations from direct interactions and gossip, rewire their social network, and act across investment, sign-up, and prisoner's dilemma scenarios.
 
+## Reproduction Artifact
+
+This repository is the public reproduction artifact for a master's course reproduction of the RepuNet paper. It preserves the adapted execution harness, seed states, scripts, compact result summaries, and reproducibility documentation needed for Stage 3 of the project.
+
+Important reproduction files:
+
+| File | Purpose |
+| --- | --- |
+| `docs/REPRODUCIBILITY.md` | End-to-end setup, execution, analysis, and expected-result guide. |
+| `docs/ARTIFACT_MANIFEST.md` | Map of source code, seeds, scripts, environment files, and results. |
+| `docs/ETAPA3_CHECKLIST.md` | Course Stage 3 requirement checklist. |
+| `docs/OPEN_SCIENCE_ARCHIVING.md` | Instructions for publishing the artifact on Zenodo, OSF, Figshare, or equivalent platforms. |
+| `utils.example.py` | Safe local LLM configuration template without real API keys. |
+| `results/` | Compact reproduced metrics and article-facing figures. |
+
+The reduced reproduction compares full RepuNet against the no-RepuNet baseline in Prisoner's Dilemma, Voluntary Participation, and Trading Investment. The complete without-gossip and without-reputation ablations from the original paper are present in the codebase but were not executed in the reduced study because of LLM API cost constraints.
+
 ## Key Contributions
 
 | Cooperation collapse | Operational reputation | Emergent collective behavior |
@@ -114,7 +131,7 @@ Recommended local key pattern:
 ```python
 import os
 
-openai_api_key = os.getenv("OPENAI_API_KEY", "sk-your-key")
+openai_api_key = os.getenv("OPENAI_API_KEY", "your-api-key")
 key_owner = "your-name"
 ```
 

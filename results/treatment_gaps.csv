@@ -1,0 +1,4 @@
+scenario,with_repunet,without_repunet,reproduction_gap,original_gap,gap_change,z_score,p_value
+PD,0.82,0.04,0.78,0.84,-0.06,11.1406,7.9596e-29
+VP,0.74,0.08,0.66,0.66,0.00,9.4888,2.3372e-21
+TI,0.8980,0.0417,0.8563,0.81,0.0463,8.4443,3.0592e-17

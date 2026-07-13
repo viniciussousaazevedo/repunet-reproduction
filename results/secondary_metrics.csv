@@ -1,0 +1,4 @@
+scenario,condition,mean_final_reputation,behavior_reputation_correlation,directed_network_edges,isolated_agents,positive_gossip_proxies
+PD,with RepuNet,0.55,undefined,0,20,0
+VP,with RepuNet,0.55,undefined,0,20,400
+TI,with RepuNet,0.55,undefined,0,20,0

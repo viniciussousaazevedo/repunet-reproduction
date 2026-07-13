@@ -1,0 +1,7 @@
+scenario,condition,steps,step_mean,step_sd,step_min,step_max,shapiro_w,shapiro_p
+PD,with RepuNet,60,0.7283,0.1385,0.5000,0.9500,0.9416,0.0064
+PD,w/o RepuNet,60,0.0458,0.0481,0.0000,0.1500,0.8162,3.497e-07
+VP,with RepuNet,40,0.6825,0.1439,0.4500,0.9000,0.9394,0.0329
+VP,w/o RepuNet,40,0.0725,0.0679,0.0000,0.2000,0.8568,0.0001
+TI,with RepuNet,100,0.9063,0.0821,0.8000,1.0000,0.7950,1.745e-10
+TI,w/o RepuNet,100,0.0521,0.0701,0.0000,0.2222,0.7177,1.425e-12

@@ -114,7 +114,7 @@ export LLM_TEMPERATURE="0"
 ```python
 import os
 
-openai_api_key = os.getenv("OPENAI_API_KEY", "sk-your-key")
+openai_api_key = os.getenv("OPENAI_API_KEY", "your-api-key")
 key_owner = "your-name"
 ```
 
